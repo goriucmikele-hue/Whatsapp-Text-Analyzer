@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+
+# WhatsApp browser session and account data
+wa_profile/
+
+# WhatsApp source database and decrypted chats
+msgstore.db
+msgstore.db.*
+whatsapp_chats*.json
+whatsapp_chats.json.json
+
+# Extracted customer requests and backups
+cereri*.json
+
+# Local pricing data and generated reports
+rezervari.csv
+*.xlsx
+
+# Ollama/runtime artifacts
+*.log
